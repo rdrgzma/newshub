@@ -14,7 +14,7 @@ $stats = [
     'published' => $db->query("SELECT COUNT(*) FROM news WHERE is_published = 1")->fetchColumn(),
     'pending' => $db->query("SELECT COUNT(*) FROM news WHERE is_published = 0")->fetchColumn(),
     'sources' => $db->query("SELECT COUNT(*) FROM sources WHERE is_active = 1")->fetchColumn(),
-    'today' => $db->query("SELECT COUNT(*) FROM news WHERE DATE(fetched_at) = CURDATE()")->fetchColumn()
+    'today' => $db->query("SELECT COUNT(*) FROM news WHERE DATE(fetched_at) =DATE('now')")->fetchColumn()
 ];
 
 // Últimas notícias pendentes
@@ -120,7 +120,7 @@ require_once '../includes/header.php';
                 <div class="col-12">
                     <div class="card">
                         <div class="card-body d-flex gap-2">
-                            <a href="fetch_now.php" class="btn btn-primary">
+                            <a href="fetch_rss.php" class="btn btn-primary">
                                 <i class="bi bi-cloud-download"></i> Buscar Notícias Agora
                             </a>
                             <a href="news.php?filter=pending" class="btn btn-warning">

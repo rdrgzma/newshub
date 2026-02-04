@@ -69,6 +69,9 @@ CREATE TABLE IF NOT EXISTS news_categories (
     FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE CASCADE
 );
 
+ALTER TABLE sources ADD COLUMN default_category_id INTEGER;
+ALTER TABLE sources ADD COLUMN default_region_id INTEGER;
+
 -- Inserir dados padrão
 INSERT OR IGNORE INTO admins (username, password) VALUES 
 ('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi'); -- senha: password

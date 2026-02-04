@@ -79,6 +79,7 @@ require_once '../includes/header.php';
 
 <div class="container-fluid">
     <div class="row">
+        <?php include 'sidebar.php'; // Incluir sidebar similar ao dashboard ?>
         <div class="col-md-9 col-lg-10 p-4 ms-auto">
             <div class="d-flex justify-content-between align-items-center mb-4">
                 <h2><i class="bi bi-file-text"></i> Notícias</h2>

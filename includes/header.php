@@ -66,6 +66,34 @@
             filter: grayscale(0%);
             opacity: 1;
         }
+
+        /* Efeito de hover nos cards */
+.news-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12) !important;
+}
+
+/* Ajuste do conteúdo da notícia */
+.full-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.full-content p {
+    margin-bottom: 1.5rem;
+}
+
+.news-body {
+    color: #2c3e50;
+    text-align: justify;
+}
     </style>
 </head>
 <body>
